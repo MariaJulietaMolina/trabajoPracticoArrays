@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP - Arrays y Strings</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>PFO 1 – Arrays y Strings</h1>
+    </header>
+
+    <main>
+        <!-- 1 -->
+        <section class="ejercicio">
+            <h3>1. Calcular el área de un rectángulo</h3>
+            <p>Escribe una función que reciba la longitud y el ancho de un rectángulo y devuelva su área. La función
+                debe retornar un valor, y luego se mostrará utilizando console.log().</p>
+            <p><b>Ejemplo:</b> <code>console.log(calcularAreaRectangulo(5, 3)); // 15</code></p>
+
+            <div class="soluciones">
+                <h4>SOLUCIÓN</h4>
+                <label>Longitud: </label>
+                <input type="number" id="longitud">
+
+                <br><br>
+
+                <label>Ancho: </label>
+                <input type="number" id="ancho">
+
+                <br><br>
+
+                <button onclick="mostrarResultado()">Calcular área</button>
+
+                <div id="solucion-1" style="margin-top: 15px; font-weight: bold;"></div>
+            </div>
+
+        </section>
+        <!-- 2 -->
+
+        <section class="ejercicio">
+            <h3>2. Contar palabras en una cadena</h3>
+            <p>Escribe una función que reciba una cadena de texto y devuelva la cantidad de palabras.</p>
+            <p><b>Ejemplo:</b> <code>console.log(contarPalabras("Humahuaca es un lugar copado")); // 5</code></p>
+
+            <h4>SOLUCIÓN</h4>
+
+
+            <label>Ingresa un texto:</label><br>
+            <input type="text" id="texto" style="width: 300px;">
+
+            <br><br>
+
+            <button onclick="mostrarCantidadPalabras()">Contar palabras</button>
+
+            <div id="solucion-2"></div>
+        </section>
+
+        <!-- 3 -->
+        <section class="ejercicio">
+            <h3>3. Contar vocales en una cadena</h3>
+            <p>Escribe una función que reciba una cadena y cuente el número de vocales.</p>
+            <p><b>Ejemplo:</b> <code>console.log(contarVocales("JavaScript")); // 3</code></p>
+
+            <h4>SOLUCIÓN</h4>
+            <label>Ingresa un texto:</label><br>
+            <input type="text" id="texto-vocales" style="width: 300px;">
+
+            <br><br>
+
+            <button onclick="mostrarVocales()">Contar vocales</button>
+
+            <div id="solucion-3"></div>
+        </section>
+        <!-- 4 -->
+
+        <section class="ejercicio">
+            <h3>4. Encontrar el palíndromo</h3>
+            <p>Escribe una función que reciba un string y devuelva true o false según si es palíndromo.</p>
+            <p><b>Ejemplos:</b> neuquen, reconocer, rallar.</p>
+
+            <h4>SOLUCIÓN</h4>
+            <label>Ingresa una palabra:</label><br>
+            <input type="text" id="texto-palindromo" style="width: 300px;">
+
+            <br><br>
+
+            <button onclick="verificarPalindromo()">Verificar</button>
+
+            <div id="solucion-4"></div>
+        </section>
+
+        <!-- 5 -->
+        <section class="ejercicio">
+            <h3>5. Edad canina</h3>
+            <p>Escribe una función que tome un valor ingresado por el usuario con prompt y calcule la edad canina (edad
+                * 7). Esta función no retorna valor: solo imprime un mensaje por consola.</p>
+
+            <h4>SOLUCIÓN</h4>
+            <button onclick="calcularEdadCanina()">Calcular edad canina</button>
+
+        </section>
+
+        <!-- 6 -->
+        <section class="ejercicio">
+            <h3>6. Capitalizar palabras</h3>
+            <p>Escribe una función que reciba una cadena y convierta la primera letra de cada palabra a mayúscula.</p>
+            <p><b>Ejemplo:</b> <code>capitalizarPalabras("hola mundo"); → "Hola Mundo"</code></p>
+
+            <h4>SOLUCIÓN</h4>
+            <label>Ingresa un texto:</label><br>
+            <input type="text" id="texto-capitalizar" style="width: 300px;">
+
+            <br><br>
+
+            <button onclick="mostrarCapitalizado()">Capitalizar</button>
+            <div id="solucion-6"></div>
+
+        </section>
+        <!-- 7 -->
+
+        <section class="ejercicio">
+            <h3>7. Fibonacci</h3>
+            <p>Escribe una función que tome un número n y devuelva los primeros n números de la sucesión de Fibonacci.
+            </p>
+            <p><b>Ejemplo:</b> <code>fibonacci(5); → [0,1,1,2,3]</code></p>
+
+            <h4>SOLUCIÓN</h4>
+            <label>Ingresa un número:</label><br>
+            <input type="number" id="numero-fibonacci" style="width: 150px;">
+
+            <br><br>
+
+            <button onclick="mostrarFibonacci()">Generar Fibonacci</button>
+            <div id="solucion-7"></div>
+        </section>
+        <!-- 8 -->
+        <section class="ejercicio">
+            <h3>8. Lista de Productos</h3>
+            <p>Utilizando el array de productos, realizar ejercicios usando forEach, map, filter, find y reduce.</p>
+
+            <h4>SOLUCIÓN</h4>
+            <button onclick="resolverEjercicio8()">Mostrar resultados</button>
+
+            <div id="solucion-8"></div>
+        </section>
+        <!-- 9 -->
+        <section class="ejercicio">
+            <h3>9. Estudiantes y Calificaciones</h3>
+            <p>Utilizando el array de estudiantes, realizar operaciones usando forEach, map, filter, find y reduce.</p>
+
+            <h4>SOLUCIÓN</h4>
+            <button onclick="resolverEjercicio9()">Mostrar resultados</button>
+            <div id="solucion-9"></div>
+        </section>
+        <!-- 10 -->
+        <section class="ejercicio">
+            <h3>10. Películas</h3>
+            <p>Utilizando el array de películas, realizar operaciones usando forEach, map, filter, find y reduce.</p>
+
+            <h4>SOLUCIÓN</h4>
+            <button onclick="resolverEjercicio10()">Mostrar resultados</button>
+            <div id="solucion-10"></div>
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
